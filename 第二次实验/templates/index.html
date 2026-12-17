@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 学习问答助手</title>
+    <!-- 三文件结构之一：样式放在独立的 style.css 中（由 app.py 的 static 目录提供） -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI 学习问答助手</h1>
+        <p class="subtitle">编程与课程问题，随时问我～（支持多轮对话）</p>
+
+        <!-- 聊天区：所有对话气泡追加在这里 -->
+        <div id="chat"></div>
+
+        <!-- 底部输入区 -->
+        <div class="input-bar">
+            <input type="text" id="message" placeholder="输入你的问题，按 Enter 或点击发送…" autocomplete="off">
+            <button id="sendBtn">发送</button>
+            <button id="clearBtn" title="清空对话">清空</button>
+        </div>
+    </div>
+
+    <!-- 三文件结构之二：逻辑放在独立的 main.js 中（由 app.py 的 static 目录提供） -->
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
